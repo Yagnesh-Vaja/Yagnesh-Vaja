@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="ft">
+  <title id="ft">Thanks for stopping by — built with care, always learning.</title>
+  <defs>
+    <linearGradient id="fa" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#61DAFB" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#61DAFB"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="20" fill="#0D1117"/>
+  <rect x="200" y="28" width="800" height="2" fill="url(#fa)"/>
+  <text x="600" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#C9D1D9"><tspan fill="#6E7681">&lt;/</tspan><tspan fill="#61DAFB">ThanksForVisiting</tspan><tspan fill="#6E7681">&gt;</tspan></text>
+  <text x="600" y="100" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8B949E">built with care · shipped with curiosity · always learning</text>
+</svg>
